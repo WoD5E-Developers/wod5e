@@ -226,6 +226,7 @@
     "Experience": {
       "AddExperience": "経験点を追加",
       "Calculated": "算出",
+      "_Date": "",
       "EditExperience": "経験点を編集",
       "History": "経験点の履歴",
       "Label": "経験点",

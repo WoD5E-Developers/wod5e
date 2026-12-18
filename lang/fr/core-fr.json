@@ -226,6 +226,7 @@
     "Experience": {
       "AddExperience": "Ajouter points d'exp.",
       "Calculated": "Calculé",
+      "_Date": "",
       "EditExperience": "Éditer",
       "History": "Historique d'exp.",
       "Label": "Expérience",

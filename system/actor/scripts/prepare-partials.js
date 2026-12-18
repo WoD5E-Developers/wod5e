@@ -24,14 +24,24 @@ export const prepareExperienceContext = async function (context, actor) {
   context.tab = context.tabs.experience
 
   // Part-specific data
-  if (actorData?.experiences) {
-    context.experiences = actorData.experiences.sort(function (xp1, xp2) {
-      const timestamp1 = xp1?.timestamp || 0
-      const timestamp2 = xp2?.timestamp || 0
+  const dateFormat = new Intl.DateTimeFormat(game.i18n.lang)
+  // Sort display copies so rendering never changes the actor's stored history.
+  context.experiences = (actorData.experiences ?? [])
+    .map((experience) => {
+      const raw = experience?.timestamp
+      const timestamp = typeof raw === 'string' && /^\d+$/.test(raw) ? Number(raw) : raw
+      const dated =
+        Number.isInteger(timestamp) &&
+        timestamp > 0 &&
+        Number.isFinite(new Date(timestamp).getTime())
 
-      return timestamp2 - timestamp1
+      return {
+        ...experience,
+        sortTimestamp: dated ? timestamp : 0,
+        date: dated ? dateFormat.format(timestamp) : '—'
+      }
     })
-  }
+    .sort((a, b) => b.sortTimestamp - a.sortTimestamp)
   context.exp = actorData.exp
   context.derivedXP = actorData.derivedXP
 

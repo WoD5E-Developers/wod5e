@@ -226,6 +226,7 @@
     "Experience": {
       "AddExperience": "Добавить опыт",
       "Calculated": "Расчитанный",
+      "_Date": "",
       "EditExperience": "Редактировать опыт",
       "History": "История опыта",
       "Label": "Опыт",

@@ -1849,7 +1849,14 @@ body.uk .actor.sheet {
 }
 .actor.sheet .tab[data-tab='experience'] .xp-header {
   font-weight: bold;
-  font-size: 14pt;
+  font-size: 12pt;
+}
+.actor.sheet .tab[data-tab='experience'] .xp-date {
+  flex: 0 0 6rem;
+  white-space: nowrap;
+}
+.actor.sheet .tab[data-tab='experience'] .xp-label {
+  overflow-wrap: anywhere;
 }
 .actor.sheet .tab[data-tab='experience'] .xp-icon {
   width: 20px;
@@ -1878,6 +1885,7 @@ body.uk .actor.sheet {
   flex-grow: 0;
 }
 .actor.sheet .tab[data-tab='experience'] .xp-controls {
+  flex: 0 0 7rem;
   text-align: right;
 }
 .actor.sheet .tab[data-tab='experience'] .spend-experience,

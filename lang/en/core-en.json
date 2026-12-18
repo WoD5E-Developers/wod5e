@@ -226,6 +226,7 @@
     "Experience": {
       "AddExperience": "Add Experience",
       "Calculated": "Calculated",
+      "Date": "Date",
       "EditExperience": "Edit Experience",
       "History": "Experience History",
       "Label": "Experience",

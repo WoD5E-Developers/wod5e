@@ -88,6 +88,7 @@
         </div>
       </div>
       <div class='xp-header flexrow'>
+        <div class='xp-date xp-header-label'>{{localize "WOD5E.Experience.Date"}}</div>
         <div class='xp-label xp-header-label'>{{localize "WOD5E.Name"}}</div>
         <div class='xp-amount xp-header-label'>{{localize "WOD5E.Amount"}}</div>
         <div class='xp-controls xp-header-label'>{{localize "WOD5E.Controls"}}</div>
@@ -104,6 +105,7 @@
             {{/ifless}}
           '
         >
+          <div class='xp-date'>{{ experience.date }}</div>
           {{#ifgr experience.value 0}}
             <img class='xp-icon xp-gain-icon' />
           {{/ifgr}}
